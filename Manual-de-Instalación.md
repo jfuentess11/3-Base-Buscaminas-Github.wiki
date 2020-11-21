@@ -4,10 +4,10 @@
 
 _**EXPLICACIÓN PARA VISUAL STUDIO CODE**_
 1. Debemos crear una carpeta llamada **buscaminas** dentro de `/src` que será nuestro paquete, en él meteremos todos nuestros ficheros .java
-2. Añadiremos en la primera línea de todos los ficheros .java la línea `package buscaminas`
+2. Añadiremos en la primera línea de todos los ficheros .java la línea `package buscaminas;`
 3. Crearemos el fichero [Manifest.txt](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/Manifest.txt)
 
-Debe quedar así al organización del las carpetas:
+Debe quedar así la organización del las carpetas:
 
 ![Organización](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/img/wiki/carpeta.PNG)
 
