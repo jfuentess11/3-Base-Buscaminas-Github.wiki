@@ -1,6 +1,6 @@
 # Implementaciones
 
-## IMPLEMANTACIÓN 1
+## IMPLEMENTACIÓN 1
 
 He añadido una cara feliz en el botón de Empezar Partida que cambiará a una cara triste si explotas una mina.
 
@@ -37,7 +37,7 @@ Al finalizar la partida he añadido que se muestre la ubicación de las minas po
 
 ### SUBIMPLEMENTACIONES DE ESTA IMPLEMENTACIÓN:
 
-* Al hacer clic en una mina, la mina en la que se clicó se pondrá con un fondo rojo haciendo entender que se ha explotado.
+* Al hacer clic en una mina, la mina en la que se clicó se pondrá con un fondo rojo haciendo entender que ha explotado.
 
 * Las minas que tuvieran una bandera puesta aparecerán como minas desactivadas ya que son minas que el usuario había descubierto.
 
@@ -50,7 +50,7 @@ Al finalizar la partida he añadido que se muestre la ubicación de las minas po
 
 ## IMPLEMENTACIÓN 6
 
-He cambiado algunos aspectos de diseño del buscaminas buscando un mayor parecido al buscaminas original o simplemente para que quede mas bonito.
+He cambiado algunos aspectos del diseño del buscaminas buscando un mayor parecido al buscaminas original o simplemente para que quede mas bonito.
 
 * Ya no aparece un 0 cuando no hay minas alrededor. 
 * Los botones no tienen ningún texto escrito.
