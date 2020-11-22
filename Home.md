@@ -6,5 +6,5 @@
 
 ***
 
-![Interfaz de juego](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/img/wiki/Banderas.PNG)
+![Partida](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/Banderas.PNG)
 
