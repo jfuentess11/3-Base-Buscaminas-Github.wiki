@@ -21,13 +21,13 @@ _Debe quedar así la organización del las carpetas:_
 
 **4.** La exportación del .jar podemos inicializarla de dos maneras:
 
-> _1._ Daremos F1 para que nos salga la búsqueda de VS Code y escribiremos `jar`, nos tendrá que salir una opción llamada `Java: Export jar...`
+_1._ Daremos F1 para que nos salga la búsqueda de VS Code y escribiremos `jar`, nos tendrá que salir una opción llamada `Java: Export jar...`
 
-> ![Exportar Jar1](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/exportarJar.png)
+![Exportar Jar1](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/exportarJar.png)
 
-> _2._ Nos iremos a `JAVA PROJECTS` y haremos clic en `Export jar...`
+_2._ Nos iremos a `JAVA PROJECTS` y haremos clic en `Export jar...`
 
-> ![Exportar Jar2](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/exportarJar2.png?raw=true)
+![Exportar Jar2](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/exportarJar2.png?raw=true)
 
 **5.** Hayas elegido la opción que sea ahora tendrás que seleccionar el _main_ del proyecto, en nuestro caso la clase `Principal`
 
