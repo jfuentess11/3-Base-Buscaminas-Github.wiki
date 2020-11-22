@@ -1,5 +1,6 @@
 # Contenidos de la Wiki del Buscaminas 
 
+* [Página Principal](https://github.com/jfuentess11/3-Base-Buscaminas-Github/wiki)
 * [Manual de Usuario](https://github.com/jfuentess11/3-Base-Buscaminas-Github/wiki/Manual-de-Usuario)
 * [Manual de Instalación](https://github.com/jfuentess11/3-Base-Buscaminas-Github/wiki/Manual-de-Instalaci%C3%B3n)
 * [Mejoras Propuestas](https://github.com/jfuentess11/3-Base-Buscaminas-Github/wiki/Mejoras-Propuestas)
