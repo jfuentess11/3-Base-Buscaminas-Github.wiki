@@ -7,4 +7,5 @@
 ***
 
 ![Partida](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/Banderas.PNG)
+![Partida](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/InterfazBomba.PNG)
 
