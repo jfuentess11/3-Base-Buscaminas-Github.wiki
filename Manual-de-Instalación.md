@@ -1,6 +1,7 @@
 # ¿Cómo puedes jugar al buscaminas?
 
 ## Creación del fichero .jar
+### Pasos a seguir
 
 _**EXPLICACIÓN PARA VISUAL STUDIO CODE**_
 
@@ -37,3 +38,26 @@ Si todo ha sido correcto se nos habrá generado un fichero .jar con el nombre de
 Ahora recomiendo cambiar el nombre del fichero a **Buscaminas.jar**
 
 [Buscaminas.jar](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/Buscaminas.jar)
+
+***
+
+## Iniciar el fichero .jar
+
+### Por Línea de Comandos (cmd)
+
+**1.** Abrir el CMD pulsando en la tecla `Win`+`R` y escribimos `cmd`
+
+**2.** Movernos a la carpeta donde esta el fichero .jar mediante el comando `cd` y _la ruta a la que queremos ir_
+
+**3.** Escribir el comando `java -jar Buscaminas.jar`
+
+![Comandos CMD](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/cmd.PNG)
+
+### Por Entorno Gráfico
+
+**1.** Hacer doble clic en el fichero **Buscaminas.jar**
+
+### _Para finalizar, disfruta del buscaminas._
+
+
+
