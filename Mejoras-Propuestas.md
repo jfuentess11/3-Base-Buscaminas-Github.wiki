@@ -19,7 +19,7 @@ He añadido un Diálogo Propio que permitirá cambiar el tamaño del tablero y n
 
 ## IMPLEMENTACIÓN 3
 
-He mejorado el sistema de abrir las casillas del tablero, de tal modo que si abres una que no tiene minas alrededor también te abrirá las adyacentes a ella y si en esta pasa lo mismo se repetiría le proceso.
+He mejorado el sistema de abrir las casillas del tablero, de tal modo que si abres una que no tiene minas alrededor también te abrirá las adyacentes a ella y si en esta pasa lo mismo se repetiría el proceso.
 
 También he quitado que aparezca un 0 cuando no hay minas alrededor para que se parezca más al buscaminas original y que los botones no tengan ningún texto escrito siguiendo la misma lógica anterior.
 
