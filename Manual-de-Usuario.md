@@ -32,15 +32,19 @@ Si no has cambiado los valores por defecto se te avisará de ello y empezarás u
 
 Esta interfaz de juego está iniciada con los valores por defecto, lo que significa que es un `tablero de 10 * 10` y tiene `20 minas` repartidas por él.
 
-* Arriba a la izquierda podemos ver el panel de `Minas`.
+***
+
+### Arriba a la izquierda podemos ver el panel de `Minas`.
 
 ![Panel Minas](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/PanelMinas.png)
 
 En el podremos ver un recuento de cuantas minas crees que siguen activas.
 
-Este panel se irá actualizando según vayas colocando banderas ![Bandera](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/Bandera.PNG) en las casillas que crees que hay una mina, si se está con un valor negativo significa que has colocado mas banderas que minas tiene la partida, por lo tanto tendrás que revisar bien las minas que crees que has descubierto.
+Este panel se irá actualizando según vayas colocando banderas ![Bandera](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/Bandera.PNG) en las casillas que crees que hay una mina, si está con un valor negativo significa que has colocado mas banderas que minas tiene la partida, por lo tanto tendrás que revisar bien las minas que crees que has descubierto.
 
-* En el centro podemos observar el botón de partida.
+***
+
+### En el centro podemos observar el botón de `Empezar` partida.
 
 ![Botón Empezar](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/PanelEmpezar1.PNG)
 
@@ -52,7 +56,9 @@ Al pulsar en él se abrirá nuevamente el mensaje del inicio del programa por si
 
 ** _Si estabas jugando con una configuración personalizada y quieres seguir en ella deberás dar click en `No` y en el diálogo de configuración pulsar directamente en `Aceptar` ya que se habrá guardado la configuración de la partida anterior_
 
-* Arriba a la derecha se encuentra el panel de `Puntuación`
+***
+
+### Arriba a la derecha se encuentra el panel de `Puntuación`.
 
 ![Panel Puntación](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/PanelPuntuaci%C3%B3n.png)
 
@@ -62,6 +68,43 @@ Una casilla abierta es un punto.
 
 ***
 
+### En la parte inferior se ubican las casillas del juego.
+
+Deberás ir abriendo las casillas pulsando en ellas.
+
+Si en la casilla que pulsas no hay minas alrededor se te abrirán más casillas, todas las que se abran con un solo click también se sumarán a la puntuación.
+
+Si tiene una mina cerca aparecerá un número en ella, indicando cuantas minas hay a su alrededor.
+
+Si crees que en una casilla hay una mina puedes ponerle una bandera para así no abrirla por error y también para ir viendo tú cuantas minas te quedan por descubrir.
+
+Si pulsas en una casilla que contiene una mina el juego habrá terminado.
+
+La mina en la que pulsaste se pondrá en rojo ![Mina Explotada](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/MinaPulsada.PNG?raw=true) porque ha explotado y aparecerán el resto de minas ![Mina](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/mina.PNG) que hay por el mapa, en el caso de que hayas acertado minas con las banderas estas aparecerán como desactivadas ![Mina Desactivada](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/MinaDesactivada.PNG) lo que te indicará cuán cerca has estado de la ansiada victoria.
+
+**_Este podría ser un ejemplo de como acaba el tablero en una partida perdida:_**
+
+![Interfaz Fin de Juego ](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/InterfazBomba.PNG)
+
+***
+
+### Mensaje Partida Ganada.
+
+![Partida Ganada](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/MensajeGanar.PNG)
+
+Si consigues abrir todas las casillas que no tienen mina habrás ganado la partida. ¡ENHORABUENA!
+
+Para seguir jugando solo pulsa en `Aceptar` y luego en el `botón de empezar` partida.
+
+***
+
+### Mensaje Partida Perdida.
+
+![Partida Ganada](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/MensajePerder.PNG)
+
+Si tienes la mala fortuna de abrir una casilla que contiene una mina habrás perdido la partida :(
+
+Para seguir jugando solo pulsa en `Aceptar` y luego en el `botón de empezar` partida.
 
 
 
