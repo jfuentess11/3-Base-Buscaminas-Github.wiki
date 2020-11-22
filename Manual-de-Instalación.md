@@ -19,7 +19,7 @@ _Debe quedar así la organización del las carpetas:_
 
 ![Organización](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/carpeta.PNG?raw=true)
 
-**4.** La exportación el .jar podemos inicializarla de dos maneras:
+**4.** La exportación del .jar podemos inicializarla de dos maneras:
 
 > _1._ Daremos F1 para que nos salga la búsqueda de VS Code y escribiremos `jar`, nos tendrá que salir una opción llamada `Java: Export jar...`
 
@@ -45,9 +45,9 @@ Ahora recomiendo cambiar el nombre del fichero a **Buscaminas.jar**
 
 ### Por Línea de Comandos (cmd)
 
-**1.** Abrir el CMD pulsando en la tecla `Win`+`R` y escribimos `cmd`
+**1.** Abrir el CMD pulsando en las teclas `Win` + `R` y escribimos `cmd`
 
-**2.** Movernos a la carpeta donde esta el fichero .jar mediante el comando `cd` y _la ruta a la que queremos ir_
+**2.** Movernos a la carpeta donde está el fichero .jar mediante el comando `cd` y _la ruta a la que queremos ir_
 
 **3.** Escribir el comando `java -jar Buscaminas.jar`
 
