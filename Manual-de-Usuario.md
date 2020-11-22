@@ -94,7 +94,7 @@ La mina en la que pulsaste se pondrá en rojo ![Mina Explotada](https://github.c
 
 ![Partida Ganada](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/MensajeGanar.PNG)
 
-Si consigues abrir todas las casillas que no tienen mina habrás ganado la partida. ¡ENHORABUENA!
+Si consigues abrir todas las casillas que no tienen mina habrás ganado la partida. ¡ENHORABUENA! 🏆
 
 Para seguir jugando solo pulsa en `Aceptar` y luego en el botón de `empezar` partida.
 
@@ -102,9 +102,9 @@ Para seguir jugando solo pulsa en `Aceptar` y luego en el botón de `empezar` pa
 
 ### Mensaje Partida Perdida.
 
-![Partida Ganada](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/MensajePerder.PNG)
+![Partida Perdida](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/MensajePerder.PNG)
 
-Si tienes la mala fortuna de abrir una casilla que contiene una mina habrás perdido la partida :(
+Si tienes la mala fortuna de abrir una casilla que contiene una mina habrás perdido la partida 😢
 
 Para seguir jugando solo pulsa en `Aceptar` y luego en el botón de `empezar` partida.
 
