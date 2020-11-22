@@ -21,8 +21,6 @@ He añadido un Diálogo Propio que permitirá cambiar el tamaño del tablero y n
 
 He mejorado el sistema de abrir las casillas del tablero, de tal modo que si abres una que no tiene minas alrededor también te abrirá las adyacentes a ella y si en esta pasa lo mismo se repetiría el proceso.
 
-También he quitado que aparezca un 0 cuando no hay minas alrededor para que se parezca más al buscaminas original y que los botones no tengan ningún texto escrito siguiendo la misma lógica anterior.
-
 ****
 
 ## IMPLEMENTACIÓN 4
@@ -47,3 +45,17 @@ Al finalizar la partida he añadido que se muestre la ubicación de las minas po
 **_Ejemplo Implementaciones 3, 4 y 5_**
 
 ![Implementaciones 3, 4 y 5](https://github.com/jfuentess11/3-Base-Buscaminas-Github/blob/master/wiki/InterfazBomba.PNG)
+
+****
+
+## IMPLEMENTACIÓN 6
+
+He cambiado algunos aspectos de diseño del buscaminas buscando un mayor parecido al buscaminas original o simplemente para que quede mas bonito.
+
+* Ya no aparece un 0 cuando no hay minas alrededor. 
+* Los botones no tienen ningún texto escrito.
+* Fondo azul clarito en casi todos los elementos de la ventana principal.
+* Bordes con título en todos los paneles visibles.
+* Fuente negrita en los paneles de puntuación y de minas.
+* Y algunos detalles menores.
+
